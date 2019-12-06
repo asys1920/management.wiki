@@ -14,3 +14,13 @@
   - service
   - util
 
+## Branch-Naming
+Each Userstory is assigned a tag, which consists of the service abbreviation, a hyphen and a 3-digit index (leading zeros included).
+Feature Branches which concern a Userstory should be named with the Tag only.
+Service abbreviations:
+- UserService -> USER
+- CarService -> CAR
+- OrderManagementService -> ORDER
+- AccountingService -> ACCT
+- PaymentService -> PAY
+
